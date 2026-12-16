@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+            color: #243047;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            padding: 35px;
+            text-align: center;
+        }
+
+        nav {
+            background: #1e3a8a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #bfdbfe;
+        }
+
+        section {
+            background: white;
+            margin: 25px auto;
+            padding: 30px;
+            max-width: 1000px;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #1e3a8a;
+            margin-bottom: 15px;
+        }
+
+        .profile {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .profile img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin: 8px;
+        }
+
+        .projects {
+            display: flex;
+            gap: 20px;
+        }
+
+        .card {
+            background: #eff6ff;
+            padding: 20px;
+            border-radius: 10px;
+            flex: 1;
+        }
+
+        .card h3 {
+            color: #172554;
+            margin-bottom: 10px;
+        }
+
+        form {
+            max-width: 600px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button {
+            background: #1e40af;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #172554;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 650px) {
+            .projects, .profile {
+                flex-direction: column;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Jackodia Simran</h1>
+        <p>Computer Science Student | Web Developer</p>
+    </header>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <section id="about">
+        <h2>About Me</h2>
+
+        <div class="profile">
+            <img src="https://placehold.co/300x300/DBEAFE/1E3A8A?text=Profile"
+                 alt="Profile placeholder image">
+
+            <p>
+                I am a Computer Science student
+                interested in programming and web development.
+                I enjoy learning new technologies and creating
+                useful projects.
+            </p>
+        </div>
+    </section>
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Java</li>
+            <li>Python</li>
+            <li>C++</li>
+            <li>Problem Solving</li>
+        </ul>
+    </section>
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="projects">
+
+            <article class="card">
+                <h3>Portfolio Website</h3>
+                <p>A personal website created using HTML and CSS.</p>
+            </article>
+
+            <article class="card">
+                <h3>Restaurant Booking</h3>
+                <p>A website for booking restaurant tables online.</p>
+            </article>
+
+            <article class="card">
+                <h3>Disaster Management</h3>
+                <p>A platform for emergency alerts and rescue support.</p>
+            </article>
+
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form onsubmit="event.preventDefault(); alert('Thank you for your message!');">
+
+            <label for="name">Name:</label>
+            <input type="text" id="name"
+                   placeholder="Enter your name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" rows="5"
+                      placeholder="Write your message"
+                      required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+    </section>
+    <footer>
+        <p>© 2026 Simran | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
